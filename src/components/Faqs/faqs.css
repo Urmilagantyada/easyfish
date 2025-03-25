@@ -1,0 +1,97 @@
+/* 🌟 Container Styling */
+/* 🌟 Main Container */
+.faqs-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-image: linear-gradient(#fb8019,#fff);
+    margin-top:10px;
+    width:90%;
+  }
+  
+  /* 📌 Box for All FAQs */
+  .faqs-box {
+    
+    width: 100%;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+  }
+  
+  /* 📖 FAQ Title */
+  .faq-title {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  /* 📌 FAQ List Container */
+  .faq-list {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+  }
+  
+  /* 📌 FAQ Item */
+  .faq-item {
+    border-bottom: 1px solid #ddd;
+    padding: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .faq-item:hover {
+    background: #f8f9fa;
+  }
+  
+  /* ❓ Question Styling */
+  .faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: #222;
+  }
+  
+  /* ⬇️⬆️ Icon Styling */
+  .faq-icon {
+    font-size: 16px;
+    color: #007bff;
+  }
+  
+  /* 📖 Answer Styling */
+  .faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out, padding 0.3s ease-in-out;
+    padding: 0 10px;
+  }
+  
+  .faq-answer.show {
+    max-height: 100px;
+    padding-top: 8px;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  /* 📱 Responsive Design */
+  @media (max-width: 478px) {
+    .faqs-container {
+      padding: 10px;
+    }
+  
+    .faqs-box {
+      padding: 15px;
+    }
+  
+    .faq-question {
+      font-size: 14px;
+    }
+  }
+  

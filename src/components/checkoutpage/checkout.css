@@ -1,0 +1,80 @@
+.success-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f8f9fa;
+  }
+  
+  .success-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    max-width: 400px;
+    width: 90%;
+  }
+  
+  .checkmark-container {
+    background: #28a745;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    margin-bottom: 15px;
+  }
+  
+  .checkmark {
+    font-size: 40px;
+    color: white;
+  }
+  
+  .success-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+  }
+  
+  .success-message {
+    font-size: 16px;
+    color: #555;
+    margin: 15px 0;
+  }
+  
+  .home-button {
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    width: 100%;
+    transition: background 0.3s;
+  }
+  
+  .home-button:hover {
+    background: #0056b3;
+  }
+  
+  @media (max-width: 478px) {
+    .success-card {
+      width: 90%;
+      padding: 20px;
+    }
+    .success-title {
+      font-size: 22px;
+    }
+    .success-message {
+      font-size: 14px;
+    }
+    .home-button {
+      font-size: 14px;
+      padding: 10px;
+    }
+  }
+  

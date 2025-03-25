@@ -1,0 +1,86 @@
+/* Background with Fish Theme */
+.customerlogin-background {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+    background: url("https://source.unsplash.com/1600x900/?fish,ocean,underwater") no-repeat center center;
+    background-size: cover;
+  }
+  
+  /* Login Form Container */
+  .customerlogin-box {
+    background: white;
+    padding: 20px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    text-align: center;
+  }
+  
+  /* Login Heading */
+  .customerlogin-title {
+    color: #2c3e50;
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: bold;
+  }
+  
+  /* Input Label */
+  .customerlogin-label {
+    display: block;
+    font-size: 14px;
+    text-align: left;
+    margin-top: 10px;
+    color: #34495e;
+    font-weight: 500;
+  }
+  
+  /* Input Fields */
+  .customerlogin-input {
+    width: 90%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #3498db;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+  
+  /* Login Button */
+  .customerlogin-button {
+    width: 90%;
+    padding: 12px;
+    margin-top: 15px;
+    background-color: #2980b9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  /* Responsive Design for 478px */
+  @media (max-width: 478px) {
+    .customerlogin-box {
+      width: 80%;
+      padding: 15px;
+      margin: auto;
+    }
+  
+    .customerlogin-input {
+      font-size: 13px;
+      padding: 8px;
+    }
+  
+    .customerlogin-button {
+      font-size: 15px;
+      padding: 10px;
+    }
+    .customerlogin-background{
+      width:100%;
+    }
+  }
+  

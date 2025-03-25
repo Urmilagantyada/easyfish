@@ -1,0 +1,133 @@
+.popup-container{
+    height:100vh;
+    width:100%;
+    position: fixed;
+    left:0;
+    top:0;
+    right:0;
+    bottom:0;
+    backdrop-filter: blur(10px);
+    z-index:1000;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#ffdce1, #fff);
+}
+.popup-block{
+    background-color: white;
+    display:flex;
+    flex-direction: column;
+    width:20%;
+    overflow-y: auto;
+    scrollbar-width:none;
+    height:50%;
+    margin:auto;
+    border-radius: 10px;
+    padding: 10px;
+    
+
+    align-items: center;
+    animation:bloom-popup 1s ease;
+    position: relative;
+    
+
+
+}
+@keyframes bloom-popup{
+    from{
+        transform:scale(0) ;
+    }
+    to{
+        transform: scale(1);
+    }
+
+}
+.item-card-1{
+    width:100%;
+    min-height:489px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: linear-gradient(#fff,#ffdce1);
+    padding: 5px;
+}
+.popup-fish-card{
+    width:100%;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    background: white;
+    padding: 10px;
+}
+.popup-search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    width:80%;
+
+}
+.imcross{
+    margin-left: 5px;
+    font-size: 24px;
+    align-self: center;
+    position:absolute;
+    right:10px;
+    top:10px;
+}
+.imcross:hover{
+    color:red;
+    cursor: pointer;
+}
+
+
+.popup-search-input {
+    width: 100%;
+    /* max-width: 478px; */
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #f39c12;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s ease-in-out;
+}
+
+.popup-search-input:focus {
+    border-color: #e67e22;
+    box-shadow: 0 0 5px rgba(243, 156, 18, 0.5);
+}
+
+/* .popup-fish-image{
+    width:200px;
+    height:200px
+} */
+ 
+ 
+  
+  
+  
+.money-container{
+    position: sticky;
+    bottom:0px;
+    width:100%;
+
+}
+@media (max-width:478px){
+    .popup-fish-card{
+        width:90%;
+    }
+    .popup-search-input{
+        width:90%;
+    }
+    .popup-block{
+        width:90%;
+    }
+    .popup-search-container{
+        width:70%;
+    }
+}

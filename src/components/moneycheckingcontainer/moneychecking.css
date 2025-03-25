@@ -1,0 +1,62 @@
+.money-checking-container {
+    
+    background: #fff;
+    border: 2px solid #eee;
+    /* padding: 15px 25px; */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    width:100%;
+    
+    align-items: center;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+  }
+  
+  .money-checking-container:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+  }
+  
+  .title {
+    font-size: 16px;
+    font-weight: 500;
+    color: #555;
+    margin-bottom: 5px;
+    flex-grow: 1;
+    
+    color:white;
+    font-weight: bold;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+    height: 10px;
+
+  }
+  .title-container{
+    background-color: red;
+    height:100%;
+    flex-grow: 1;
+    padding-bottom: 18px;
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+
+  }
+  
+  .price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #28a745;
+    letter-spacing: 0.5px;
+    
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    width:50px;
+    height:10px;
+  }
+  .price-container{
+    background-color: #2c0563;
+    height:100%;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+  
