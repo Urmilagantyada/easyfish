@@ -3,11 +3,11 @@ import "./App.css";
 import { HomePage } from "./components/home-page/home-page";
 import { Header } from "./components/header/header";
 import { Footer } from "./components/footer/footer";
-import { Customersignup } from "./components/customersignupp/customersignup";
+
 // import { Cart } from './components/cart/cart';
 import { useState, useEffect } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-// import Signup from './components/customer-sign-up/customer-signup';
+
 // import { CustomerLogin } from "./components/customerloginpage/customerlogin";
 import OrderSuccess from "./components/checkoutpage/checkout";
 import MyProfile from "./components/myprofilepage/myprofile";

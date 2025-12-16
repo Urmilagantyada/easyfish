@@ -1,69 +1,66 @@
 /* Background with Fish Theme */
 import { useState } from "react";
 import "./customerlogin.css";
-import Cookies from "js-cookie"
-import {useNavigate} from "react-router-dom"
+import Cookies from "js-cookie";
+import { useNavigate } from "react-router-dom";
 
-export const CustomerLogin = ({setIsSignup}) => {
+export const CustomerLogin = ({ setIsSignup }) => {
   const [loginDetails, setLoginDetails] = useState({
-    email: "",
+    phone: "", // Changed from email to phone
     password: "",
   });
-  const navigate=useNavigate()
 
-  const onChangeEmail = (e) => {
-    setLoginDetails((prev) => ({ ...prev, email: e.target.value }));
+  const navigate = useNavigate();
+
+  const onChangePhone = (e) => {
+    setLoginDetails((prev) => ({ ...prev, phone: e.target.value }));
   };
 
   const onChangePassword = (e) => {
     setLoginDetails((prev) => ({ ...prev, password: e.target.value }));
   };
-const onSuccessfulLogin=(jwtToken)=>{
-  Cookies.set("jwtToken",jwtToken,{expires:7})
-  navigate("/")
-  setIsSignup(false)
 
-}
+  const onSuccessfulLogin = (jwtToken) => {
+    Cookies.set("jwtToken", jwtToken, { expires: 7 });
+    navigate("/");
+    setIsSignup(false);
+  };
+
   const handleSubmit = async (e) => {
-
     e.preventDefault();
-    const url="http://localhost:3003/customer/login"
-    const options={
-      method:"POST",
-      headers:{
-        "Content-Type":"application/json",
-        "Accept":"application/json",
-        
+    const url = "http://127.0.0.1:5000/api/customer_login";
+    const options = {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
       },
-      body:JSON.stringify(loginDetails)
+      body: JSON.stringify(loginDetails),
+    };
 
-
+    try {
+      const response = await fetch(url, options);
+      if (response.ok) {
+        const output = await response.json();
+        console.log(output, "abcssdf");
+        onSuccessfulLogin(output.jwtToken);
+      }
+    } catch (e) {
+      console.log(e.message);
     }
-    const response=await fetch(url,options)
-    try{
-    if (response.ok){
-      const output=await response.json()
-      onSuccessfulLogin(output.jwtToken)
-
-    }
-  }
-  catch(e){
-    console.log(e.message)
-  }
-    
   };
 
   return (
-    
+    <div className="customerlogin-background">
       <div className="customerlogin-box">
         <h2 className="customerlogin-title">Customer Login</h2>
         <form onSubmit={handleSubmit}>
           <label className="customerlogin-label">
-            Email:
+            Phone:
             <input
-              type="email"
-              value={loginDetails.email}
-              onChange={onChangeEmail}
+              type="tel" // Changed to phone input type
+              value={loginDetails.phone}
+              onChange={onChangePhone}
               required
               className="customerlogin-input"
             />
@@ -85,6 +82,6 @@ const onSuccessfulLogin=(jwtToken)=>{
           </button>
         </form>
       </div>
-    
+    </div>
   );
 };
